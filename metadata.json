@@ -1,0 +1,6 @@
+{
+  "name": "PulseApp",
+  "description": "Mobile workspace companion for exploring modules, saving favorites locally, integrating live REST feeds, and managing alert preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+Turn this PulseApp mobile design into a working, interactive React mobile web app (centered in a 390px mobile phone frame) with clean, separate files for every module:
+Required file structure:
+1. src/screens/SignupScreen.tsx — Sign-up screen with Username, Email, and Password inputs, a "Sign Up" button, and a "Login" link. Show a clear red error message if any field is empty, password is under 6 chars, or email is already registered (e.g. "taken@pulseapp.io").
+2. src/screens/LoginScreen.tsx — Login screen with Email and Password inputs, a "Sign Up" button (that logs in or registers), and a "Sign Up" link at the bottom. Show a clear red error message when login fails (e.g. wrong password or unregistered email).
+3. src/screens/HomeScreen.tsx — Home screen showing the PulseApp logo in the top header, a Settings menu icon on the top right, a list of items with clear navigation arrow icons to open the Detail screen, and bottom/top tabs for Home, API Feed, and Favorites/Profile.
+4. src/screens/DetailScreen.tsx — Detail screen displaying full item info (title, category, image/icon, description) and a "Save to Favorites" button that saves to localStorage.
+5. src/storage/localStorage.ts — Helper functions to save, load, and remove favorite items and user preferences in browser localStorage under keys "pulse_favorites" and "pulse_settings".
+6. src/services/apiService.ts — Fetches live data from a real public REST API (e.g., https://jsonplaceholder.typicode.com/posts?_limit=5) and displays the fetched items on the External API Integration screen.
+7. src/components/SettingsMenu.tsx — Settings menu component triggered by the settings menu icon, displaying menu items: "Profile", "Settings", "Notifications", and "Logout".
+8. src/screens/SettingsScreen.tsx — Settings screen with toggle switches ("Dark Mode", "Local Sync", "Auto Refresh") and a "Save Settings" button persisted to localStorage.
+9. src/services/notifications.ts — Notification configuration and trigger logic with a "Send Test Notification" button on the Notifications screen that triggers both a browser Notification API alert (with permission request) and a prominent on-screen test notification banner.
+Start on the Login screen and make all screens, error states, localStorage persistence, API fetch, settings menu, settings screen, and test notifications fully clickable and functional. You can hotlink images from the html
